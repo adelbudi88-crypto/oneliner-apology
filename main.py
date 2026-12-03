@@ -18,6 +18,9 @@ MIN_CHARS = 1
 MAX_CHARS = 200
 
 
+# The punch stays at the very end on purpose: the reader only realises
+# the "fix" destroyed the whole app after already believing the apology,
+# so the last words do all the work of turning confidence into regret.
 def build_line():
     """Return the single apology sentence, exactly as it will be judged."""
     return (
